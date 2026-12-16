@@ -1,5 +1,7 @@
 # Thirukkural Finder v2
 
+**Live demo:** https://thirukkural-finder.streamlit.app
+
 Semantic search over all 1330 Thirukkural couplets. Ask in English, Tamil or Tanglish and get the most relevant kurals with Tamil and English meanings.
 
 ## v1 vs v2
